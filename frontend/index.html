@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Login | Footprint Logger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="max-width: 400px; margin: 100px auto;" class="card">
+        <h2 id="auth-title">Login</h2>
+        <div id="error" style="color:red; display:none; margin-bottom:10px;"></div>
+        <form id="auth-form">
+            <input type="email" id="email" placeholder="Email" class="form-control" required>
+            <input type="password" id="password" placeholder="Password" class="form-control" required>
+            <button type="submit" class="btn-primary">Continue</button>
+        </form>
+        <p style="margin-top:10px; text-align:center;"><a href="#" id="toggle">Register instead</a></p>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html>
